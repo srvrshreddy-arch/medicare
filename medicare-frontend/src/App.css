@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #d6dde3;
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.med-card {
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.doctor-card {
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+  cursor: pointer;
+}
+
+.doctor-card:hover {
+  transform: translateY(-6px) scale(1.015);
+  border-color: #1d3557;
+  box-shadow: 0 18px 36px rgba(29, 53, 87, 0.18);
+  background-color: #f8fbff;
+}
+
+.med-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 14px;
+  background-color: #ffffff;
+  color: #0f172a;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.med-input:focus {
+  border-color: #1d3557;
+  box-shadow: 0 0 0 3px rgba(29, 53, 87, 0.12);
+}
+
+.med-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #1d3557 0%, #3a5a78 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.med-btn:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(29, 53, 87, 0.22);
+}
+
+.med-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn {
+  background-color: #1d3557;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
+
+/* Base full-width protection across all devices */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Tablet Layout (601px - 1024px) */
+@media (max-width: 1024px) {
+  nav, header, .navbar {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 14px 24px !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+  }
+
+  .main-container, .login-container, .hero-section, .auth-wrapper,
+  .dashboard-container, .doctors-grid {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 20px !important;
+    gap: 20px !important;
+  }
+
+  .login-card, .signin-card, .hero-card, .doctor-banner {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+
+/* Phone Layout (up to 600px) */
+@media (max-width: 600px) {
+  nav, header, .navbar {
+    padding: 12px 16px !important;
+    justify-content: space-between !important;
+  }
+
+  .main-container, .login-container, .hero-section, .auth-wrapper,
+  .dashboard-container {
+    padding: 14px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .login-card, .signin-card, .hero-card, .doctor-banner, .doctor-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 16px 0 !important;
+  }
+
+  input, select, button {
+    font-size: 16px !important;
+  }
+}
